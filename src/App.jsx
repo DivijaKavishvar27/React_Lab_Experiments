@@ -1,8 +1,8 @@
 function App() {
   return (
     <div>
-      <h1>Hello, World!</h1>
-      <p>Welcome to My React App</p>
+      <h1>Welcome to My React App</h1>
+      <h1>Hello, there!</h1>
     </div>
   )
 }
