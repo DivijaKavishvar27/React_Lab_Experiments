@@ -1,4 +1,105 @@
-#root {
+.counter-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+  background: #ffffff;
+}
+
+.counter-card {
+  width: min(840px, 100%);
+  border-radius: 10px;
+  background: #bdd8e5;
+  padding: 42px 48px 40px;
+  text-align: center;
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.08);
+}
+
+.counter-card h1 {
+  margin: 0;
+  font-size: clamp(2.7rem, 5vw, 4.2rem);
+  line-height: 1.05;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.counter-card hr {
+  border: 0;
+  height: 1px;
+  margin: 28px 0 32px;
+  background: rgba(0, 0, 0, 0.24);
+}
+
+.counter-card h2 {
+  margin: 0 0 28px;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.1;
+  font-weight: 700;
+}
+
+.step-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  margin: 0 auto 34px;
+  width: fit-content;
+  font-size: clamp(1.35rem, 2vw, 1.75rem);
+  font-weight: 400;
+}
+
+.step-row span {
+  margin-right: 6px;
+}
+
+.step-row input {
+  width: 320px;
+  height: 38px;
+  border: 1px solid #9f9f9f;
+  border-radius: 2px;
+  padding: 0 10px;
+  background: #ffffff;
+  font-size: 1.1rem;
+}
+
+.button-row {
+  display: flex;
+  justify-content: center;
+  gap: 2px;
+  flex-wrap: wrap;
+}
+
+.button-row button {
+  min-width: 112px;
+  border: 1px solid #a0a0a0;
+  border-radius: 3px;
+  padding: 6px 14px;
+  background: #efefef;
+  color: #111;
+  font-size: 1.05rem;
+  line-height: 1.1;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.button-row button:hover {
+  background: #e7e7e7;
+}
+
+@media (max-width: 640px) {
+  .counter-card {
+    padding: 28px 18px 24px;
+  }
+
+  .step-row {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .step-row input {
+    width: min(320px, 100%);
+  }
+}#root {
   max-width: 1280px;
   margin: 0 auto;
   padding: 2rem;

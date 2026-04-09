@@ -1,10 +1,7 @@
+import Counter from './Counter.jsx'
+
 function App() {
-  return (
-    <div>
-      <h1>Welcome to My React App</h1>
-      <h1>Hello, there!</h1>
-    </div>
-  )
+  return <Counter />
 }
 
 export default App
