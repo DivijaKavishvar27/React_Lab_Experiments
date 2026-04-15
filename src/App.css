@@ -1,114 +1,180 @@
 .app-shell {
   min-height: 100vh;
-  padding: 20px 20px 32px;
+  padding: 18px 4px 28px;
   background: #ffffff;
 }
 
-.app-shell h1 {
-  margin: 0;
-  text-align: center;
-  font-size: clamp(2rem, 4vw, 3.5rem);
+.cart-app h1 {
+  margin: 0 0 34px;
+  padding-left: 6px;
+  font-size: clamp(2.4rem, 4.5vw, 4rem);
   line-height: 1.05;
   font-weight: 700;
 }
 
-.auth-card {
-  width: min(640px, 100%);
-  margin: 72px auto 0;
-  border: 1px solid #d2d2d2;
-  padding: 36px 36px 40px;
-  background: #fff;
-}
-
-.login-panel,
-.greeting-panel {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-.login-panel {
-  align-items: flex-start;
-  max-width: 540px;
+.summary-card,
+.items-card {
+  width: min(948px, calc(100% - 8px));
   margin: 0 auto;
+  border: 1px solid #d7d7d7;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.02);
 }
 
-.login-panel h2,
-.greeting-panel h2 {
+.summary-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 32px;
+  padding: 40px 22px 40px 24px;
+  background: #edf4fb;
+}
+
+.summary-card p {
   margin: 0;
-  font-size: clamp(2rem, 3vw, 3rem);
-  line-height: 1.1;
-  font-weight: 700;
-}
-
-.login-panel label {
-  margin-top: 28px;
-  font-size: clamp(1.2rem, 1.8vw, 1.6rem);
+  font-size: clamp(1.5rem, 2.2vw, 2.2rem);
   line-height: 1.2;
 }
 
-.login-panel input {
-  width: 100%;
-  margin-top: 10px;
-  border: 3px solid #343434;
-  border-radius: 4px;
-  padding: 10px 12px;
-  font: inherit;
-  font-size: clamp(1rem, 1.4vw, 1.2rem);
+.summary-card strong {
+  font-weight: 700;
 }
 
-.login-panel button,
-.greeting-panel button {
-  border: 1px solid #9a9a9a;
+.outline-button,
+.item-form button,
+.remove-button {
+  border: 2px solid #888;
   border-radius: 4px;
-  padding: 12px 28px;
   background: #efefef;
   color: #111;
   font: inherit;
-  font-size: 1rem;
   cursor: pointer;
 }
 
-.login-panel button {
-  width: min(100%, 100%);
-  margin-top: 18px;
-  padding-block: 14px;
+.outline-button {
+  min-width: 176px;
+  padding: 10px 18px;
+  font-size: 1.45rem;
+  line-height: 1;
 }
 
-.greeting-panel {
-  gap: 18px;
-  text-align: center;
+.items-card {
+  padding: 42px 44px 56px;
 }
 
-.greeting-panel h2 {
+.item-form {
   display: flex;
   align-items: center;
-  gap: 12px;
-  justify-content: center;
-  flex-wrap: wrap;
+  gap: 0;
+  max-width: 508px;
+  margin-bottom: 48px;
 }
 
-.greeting-panel p {
+.item-form input {
+  flex: 1;
+  min-width: 0;
+  border: 2px solid #8c8c8c;
+  border-right-width: 0;
+  border-radius: 4px 0 0 4px;
+  padding: 13px 14px;
+  font-size: 1.3rem;
+  line-height: 1.2;
+}
+
+.item-form button {
+  border-radius: 0 4px 4px 0;
+  padding: 12px 22px;
+  font-size: 1.3rem;
+  line-height: 1.2;
+  border-color: #202020;
+  border-width: 4px;
+  margin-left: -1px;
+}
+
+.cart-list {
+  list-style: none;
+  padding: 0;
   margin: 0;
-  font-size: clamp(1.1rem, 1.8vw, 1.5rem);
 }
 
-.greeting-panel button {
-  margin-top: 18px;
-  min-width: 152px;
+.cart-list-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0 18px;
+  border-bottom: 2px dashed #d6d6d6;
+  font-size: clamp(1.6rem, 2vw, 2.05rem);
+  line-height: 1.15;
 }
 
-@media (max-width: 640px) {
+.cart-list-item span {
+  overflow-wrap: anywhere;
+}
+
+.remove-button {
+  border: 0;
+  background: transparent;
+  color: #ff625d;
+  padding: 0;
+  font-size: clamp(1.35rem, 1.7vw, 1.7rem);
+  line-height: 1.15;
+}
+
+.empty-state {
+  padding: 12px 0 0;
+  color: #666;
+  font-size: 1.2rem;
+}
+
+@media (max-width: 700px) {
   .app-shell {
-    padding: 16px 12px 24px;
+    padding: 16px 6px 24px;
   }
 
-  .auth-card {
-    margin-top: 48px;
-    padding: 24px 18px 28px;
+  .cart-app h1 {
+    margin-bottom: 24px;
   }
 
-  .login-panel label {
-    margin-top: 24px;
+  .summary-card,
+  .items-card {
+    width: min(100%, calc(100% - 4px));
+  }
+
+  .summary-card {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 24px 18px;
+  }
+
+  .summary-card button {
+    align-self: flex-end;
+  }
+
+  .items-card {
+    padding: 24px 18px 30px;
+  }
+
+  .item-form {
+    flex-direction: column;
+    align-items: stretch;
+    max-width: 100%;
+    margin-bottom: 28px;
+  }
+
+  .item-form input,
+  .item-form button {
+    border-radius: 4px;
+    border-width: 2px;
+  }
+
+  .item-form button {
+    margin-left: 0;
+  }
+
+  .cart-list-item {
+    font-size: 1.35rem;
   }
 }
