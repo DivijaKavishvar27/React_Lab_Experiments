@@ -19,3 +19,12 @@ body,
 #root {
   min-height: 100%;
 }
+
+body {
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
